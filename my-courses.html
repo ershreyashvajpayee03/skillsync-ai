@@ -1,0 +1,904 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Courses | SkillSync AI</title>
+</head>
+
+<body class="my-courses-page">
+
+    <!-- Dashboard Navigation Bar -->
+    <header class="workspace-navbar">
+
+        <!-- Logo -->
+        <h2>
+            <a href="index.html" class="brand-link">
+                <span class="logo-icon">✺</span> SkillSync AI
+            </a>
+        </h2>
+
+        <!-- Search Bar -->
+        <div class="workspace-search">
+
+            <span>⌕</span>
+
+            <input type="search"
+                   placeholder="Search anything..."
+                   aria-label="Search dashboard">
+
+        </div>
+
+        <!-- Navigation Actions -->
+        <div class="workspace-actions">
+
+            <a href="index.html" class="workspace-home">
+                Home
+            </a>
+
+            <button class="workspace-notification"
+                    type="button"
+                    aria-label="Notifications">
+
+                ♧
+
+                <span class="notification-dot"></span>
+
+            </button>
+
+            <button class="workspace-avatar"
+                    type="button"
+                    aria-label="User profile">
+
+                SV
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Workspace -->
+    <div class="workspace-layout">
+
+
+        <!-- Dashboard Sidebar -->
+        <aside class="workspace-sidebar">
+
+            <div class="workspace-user">
+
+                <div class="workspace-user-avatar">
+                    SV
+                </div>
+
+                <div class="workspace-user-info">
+
+                    <h3>Shreyash</h3>
+
+                    <p>Student Account</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Sidebar Navigation -->
+            <nav class="workspace-menu">
+
+                <p class="workspace-menu-title">
+                    WORKSPACE
+                </p>
+
+                <a href="index.html#dashboard"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">⌂</span>
+
+                    Dashboard
+
+                </a>
+
+                <a href="my-courses.html"
+                   class="workspace-menu-item active"
+                   aria-current="page">
+
+                    <span class="workspace-menu-icon">▤</span>
+
+                    My Courses
+
+                </a>
+
+                <a href="index.html#schedule"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">▦</span>
+
+                    Schedule
+
+                </a>
+
+                <a href="index.html#achievements"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">☆</span>
+
+                    Achievements
+
+                </a>
+
+
+                <p class="workspace-menu-title">
+                    ANALYTICS
+                </p>
+
+                <a href="index.html#progress"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">▥</span>
+
+                    My Progress
+
+                </a>
+
+                <a href="index.html#messages"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">✉</span>
+
+                    Messages
+
+                </a>
+
+                <a href="index.html#analytics"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">◉</span>
+
+                    Analytics
+
+                </a>
+
+            </nav>
+
+
+            <!-- Sidebar Bottom Section -->
+            <div class="workspace-sidebar-bottom">
+
+                <div class="workspace-upgrade">
+
+                    <span>✦</span>
+
+                    <h3>Unlock more features</h3>
+
+                    <p>
+                        Upgrade your learning experience
+                        with SkillSync Pro.
+                    </p>
+
+                    <a href="pricing.html">
+                        View Plans →
+                    </a>
+
+                </div>
+
+                <a href="login.html" class="workspace-logout">
+
+                    <span>⇥</span>
+
+                    Log Out
+
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="workspace-main">
+
+
+            <!-- Breadcrumb Navigation -->
+            <div class="workspace-breadcrumb">
+
+                <a href="index.html#dashboard">
+                    Dashboard
+                </a>
+
+                <span>›</span>
+
+                <span>My Courses</span>
+
+            </div>
+
+
+            <!-- Page Heading -->
+            <section class="my-courses-heading">
+
+                <div>
+
+                    <span class="my-courses-tag">
+                        YOUR LEARNING JOURNEY
+                    </span>
+
+                    <h1>My Courses</h1>
+
+                    <p>
+                        Continue learning, track your progress
+                        and achieve your goals.
+                    </p>
+
+                </div>
+
+                <a href="courses.html" class="workspace-primary-btn">
+
+                    + New Course
+
+                </a>
+
+            </section>
+
+
+            <!-- Statistics Cards -->
+            <section class="enrolled-stats">
+
+
+                <!-- Total Courses -->
+                <article class="enrolled-stat">
+
+                    <div class="enrolled-stat-top">
+
+                        <span class="enrolled-stat-icon stat-blue">
+                            ▤
+                        </span>
+
+                        <span class="enrolled-stat-label">
+                            TOTAL
+                        </span>
+
+                    </div>
+
+                    <h2>6</h2>
+
+                    <p>Enrolled Courses</p>
+
+                </article>
+
+
+                <!-- In Progress -->
+                <article class="enrolled-stat">
+
+                    <div class="enrolled-stat-top">
+
+                        <span class="enrolled-stat-icon stat-orange">
+                            ◷
+                        </span>
+
+                        <span class="enrolled-stat-label">
+                            ACTIVE
+                        </span>
+
+                    </div>
+
+                    <h2>4</h2>
+
+                    <p>Courses in Progress</p>
+
+                </article>
+
+
+                <!-- Completed -->
+                <article class="enrolled-stat">
+
+                    <div class="enrolled-stat-top">
+
+                        <span class="enrolled-stat-icon stat-green">
+                            ✓
+                        </span>
+
+                        <span class="enrolled-stat-label">
+                            FINISHED
+                        </span>
+
+                    </div>
+
+                    <h2>2</h2>
+
+                    <p>Completed Courses</p>
+
+                </article>
+
+
+                <!-- Learning Hours -->
+                <article class="enrolled-stat">
+
+                    <div class="enrolled-stat-top">
+
+                        <span class="enrolled-stat-icon stat-purple">
+                            ◉
+                        </span>
+
+                        <span class="enrolled-stat-label">
+                            STUDY TIME
+                        </span>
+
+                    </div>
+
+                    <h2>42.5h</h2>
+
+                    <p>Total Learning Hours</p>
+
+                </article>
+
+            </section>
+
+
+            <!-- Continue Learning Banner -->
+            <section class="resume-banner">
+
+                <div class="resume-banner-content">
+
+                    <span class="resume-tag">
+                        ✦ PICK UP WHERE YOU LEFT OFF
+                    </span>
+
+                    <h2>Keep up the great work!</h2>
+
+                    <p>
+                        You are 75% through Python Fundamentals.
+                        Continue at your own pace.
+                    </p>
+
+                    <a href="#python-course" class="resume-button">
+
+                        View Current Course →
+
+                    </a>
+
+                </div>
+
+                <div class="resume-illustration" aria-hidden="true">
+
+                    <div class="resume-circle">
+
+                        <span>75%</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Enrolled Courses Section -->
+            <section class="enrolled-section">
+
+                <div class="enrolled-heading">
+
+                    <div>
+
+                        <h2>Your Enrolled Courses</h2>
+
+                        <p>Manage and explore your learning activity.</p>
+
+                    </div>
+
+                    <select class="enrolled-sort"
+                            aria-label="Sort courses">
+
+                        <option>Recently Accessed</option>
+
+                        <option>Recently Enrolled</option>
+
+                        <option>Highest Progress</option>
+
+                        <option>Course Name</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- CSS-only Filter Controls -->
+                <div class="enrolled-filter">
+
+
+                    <!-- Radio Inputs -->
+                    <input type="radio"
+                           name="course-filter"
+                           id="filter-all"
+                           checked>
+
+                    <input type="radio"
+                           name="course-filter"
+                           id="filter-progress">
+
+                    <input type="radio"
+                           name="course-filter"
+                           id="filter-completed">
+
+
+                    <!-- Filter Labels -->
+                    <div class="enrolled-tabs">
+
+                        <label for="filter-all">
+                            All Courses (6)
+                        </label>
+
+                        <label for="filter-progress">
+                            In Progress (4)
+                        </label>
+
+                        <label for="filter-completed">
+                            Completed (2)
+                        </label>
+
+                    </div>
+
+
+                    <!-- Courses Container -->
+                    <div class="enrolled-container">
+
+
+                        <!-- Course 1 -->
+                        <article class="enrolled-card in-progress"
+                                 id="python-course">
+
+                            <div class="enrolled-thumbnail">
+
+                                <img src="assets/python.jpg"
+                                     alt="Python programming course"
+                                     loading="lazy">
+
+                                <span class="enrolled-status ongoing">
+                                    In Progress
+                                </span>
+
+                            </div>
+
+                            <div class="enrolled-card-content">
+
+                                <span class="enrolled-category">
+                                    PROGRAMMING
+                                </span>
+
+                                <h3>Python Fundamentals</h3>
+
+                                <p class="enrolled-instructor">
+                                    By James Carter
+                                </p>
+
+                                <div class="enrolled-meta">
+
+                                    <span>◷ 6 Hours</span>
+
+                                    <span>▤ 24 Lessons</span>
+
+                                </div>
+
+                                <div class="enrolled-progress-info">
+
+                                    <span>Course Progress</span>
+
+                                    <strong>75%</strong>
+
+                                </div>
+
+                                <div class="enrolled-progress">
+
+                                    <div class="enrolled-progress-fill"
+                                         style="--course-progress: 75%;">
+                                    </div>
+
+                                </div>
+
+                                <p class="enrolled-lessons">
+                                    18 of 24 lessons completed
+                                </p>
+
+                                <button type="button"
+                                        class="enrolled-continue-btn">
+
+                                    Continue Learning →
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- Course 2 -->
+                        <article class="enrolled-card in-progress">
+
+                            <div class="enrolled-thumbnail">
+
+                                <img src="assets/web-design.jpg"
+                                     alt="Web development course"
+                                     loading="lazy">
+
+                                <span class="enrolled-status ongoing">
+                                    In Progress
+                                </span>
+
+                            </div>
+
+                            <div class="enrolled-card-content">
+
+                                <span class="enrolled-category">
+                                    DEVELOPMENT
+                                </span>
+
+                                <h3>Web Development Bootcamp</h3>
+
+                                <p class="enrolled-instructor">
+                                    By Sarah Johnson
+                                </p>
+
+                                <div class="enrolled-meta">
+
+                                    <span>◷ 24 Hours</span>
+
+                                    <span>▤ 24 Lessons</span>
+
+                                </div>
+
+                                <div class="enrolled-progress-info">
+
+                                    <span>Course Progress</span>
+
+                                    <strong>50%</strong>
+
+                                </div>
+
+                                <div class="enrolled-progress">
+
+                                    <div class="enrolled-progress-fill"
+                                         style="--course-progress: 50%;">
+                                    </div>
+
+                                </div>
+
+                                <p class="enrolled-lessons">
+                                    12 of 24 lessons completed
+                                </p>
+
+                                <button type="button"
+                                        class="enrolled-continue-btn">
+
+                                    Continue Learning →
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- Course 3 -->
+                        <article class="enrolled-card in-progress">
+
+                            <div class="enrolled-thumbnail">
+
+                                <img src="assets/machine-learning.jpg"
+                                     alt="Machine learning course"
+                                     loading="lazy">
+
+                                <span class="enrolled-status ongoing">
+                                    In Progress
+                                </span>
+
+                            </div>
+
+                            <div class="enrolled-card-content">
+
+                                <span class="enrolled-category">
+                                    ARTIFICIAL INTELLIGENCE
+                                </span>
+
+                                <h3>Machine Learning Essentials</h3>
+
+                                <p class="enrolled-instructor">
+                                    By Alex Morgan
+                                </p>
+
+                                <div class="enrolled-meta">
+
+                                    <span>◷ 12 Hours</span>
+
+                                    <span>▤ 20 Lessons</span>
+
+                                </div>
+
+                                <div class="enrolled-progress-info">
+
+                                    <span>Course Progress</span>
+
+                                    <strong>30%</strong>
+
+                                </div>
+
+                                <div class="enrolled-progress">
+
+                                    <div class="enrolled-progress-fill"
+                                         style="--course-progress: 30%;">
+                                    </div>
+
+                                </div>
+
+                                <p class="enrolled-lessons">
+                                    6 of 20 lessons completed
+                                </p>
+
+                                <button type="button"
+                                        class="enrolled-continue-btn">
+
+                                    Continue Learning →
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- Course 4 -->
+                        <article class="enrolled-card in-progress">
+
+                            <div class="enrolled-thumbnail">
+
+                                <img src="assets/figma.jpg"
+                                     alt="Figma design course"
+                                     loading="lazy">
+
+                                <span class="enrolled-status ongoing">
+                                    In Progress
+                                </span>
+
+                            </div>
+
+                            <div class="enrolled-card-content">
+
+                                <span class="enrolled-category">
+                                    DESIGN
+                                </span>
+
+                                <h3>UI/UX Design with Figma</h3>
+
+                                <p class="enrolled-instructor">
+                                    By John Doe
+                                </p>
+
+                                <div class="enrolled-meta">
+
+                                    <span>◷ 8 Hours</span>
+
+                                    <span>▤ 20 Lessons</span>
+
+                                </div>
+
+                                <div class="enrolled-progress-info">
+
+                                    <span>Course Progress</span>
+
+                                    <strong>65%</strong>
+
+                                </div>
+
+                                <div class="enrolled-progress">
+
+                                    <div class="enrolled-progress-fill"
+                                         style="--course-progress: 65%;">
+                                    </div>
+
+                                </div>
+
+                                <p class="enrolled-lessons">
+                                    13 of 20 lessons completed
+                                </p>
+
+                                <button type="button"
+                                        class="enrolled-continue-btn">
+
+                                    Continue Learning →
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- Course 5 -->
+                        <article class="enrolled-card completed">
+
+                            <div class="enrolled-thumbnail">
+
+                                <img src="assets/data-structures.jpg"
+                                     alt="Data structures course"
+                                     loading="lazy">
+
+                                <span class="enrolled-status finished">
+                                    ✓ Completed
+                                </span>
+
+                            </div>
+
+                            <div class="enrolled-card-content">
+
+                                <span class="enrolled-category">
+                                    PROGRAMMING
+                                </span>
+
+                                <h3>Data Structures in C</h3>
+
+                                <p class="enrolled-instructor">
+                                    By Daniel Wilson
+                                </p>
+
+                                <div class="enrolled-meta">
+
+                                    <span>◷ 14 Hours</span>
+
+                                    <span>▤ 20 Lessons</span>
+
+                                </div>
+
+                                <div class="enrolled-progress-info">
+
+                                    <span>Course Progress</span>
+
+                                    <strong>100%</strong>
+
+                                </div>
+
+                                <div class="enrolled-progress">
+
+                                    <div class="enrolled-progress-fill"
+                                         style="--course-progress: 100%;">
+                                    </div>
+
+                                </div>
+
+                                <p class="enrolled-lessons">
+                                    20 of 20 lessons completed
+                                </p>
+
+                                <button type="button"
+                                        class="enrolled-review-btn">
+
+                                    Review Course →
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- Course 6 -->
+                        <article class="enrolled-card completed">
+
+                            <div class="enrolled-thumbnail">
+
+                                <img src="assets/deep-learning.jpg"
+                                     alt="Deep learning course"
+                                     loading="lazy">
+
+                                <span class="enrolled-status finished">
+                                    ✓ Completed
+                                </span>
+
+                            </div>
+
+                            <div class="enrolled-card-content">
+
+                                <span class="enrolled-category">
+                                    ARTIFICIAL INTELLIGENCE
+                                </span>
+
+                                <h3>Deep Learning Specialization</h3>
+
+                                <p class="enrolled-instructor">
+                                    By Emily Davis
+                                </p>
+
+                                <div class="enrolled-meta">
+
+                                    <span>◷ 30 Hours</span>
+
+                                    <span>▤ 30 Lessons</span>
+
+                                </div>
+
+                                <div class="enrolled-progress-info">
+
+                                    <span>Course Progress</span>
+
+                                    <strong>100%</strong>
+
+                                </div>
+
+                                <div class="enrolled-progress">
+
+                                    <div class="enrolled-progress-fill"
+                                         style="--course-progress: 100%;">
+                                    </div>
+
+                                </div>
+
+                                <p class="enrolled-lessons">
+                                    30 of 30 lessons completed
+                                </p>
+
+                                <button type="button"
+                                        class="enrolled-review-btn">
+
+                                    Review Course →
+
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Explore More Courses Section -->
+            <section class="enrolled-explore">
+
+                <div>
+
+                    <h2>Ready to learn something new?</h2>
+
+                    <p>
+                        Discover more courses and take your
+                        skills to the next level.
+                    </p>
+
+                </div>
+
+                <a href="courses.html" class="workspace-primary-btn">
+
+                    Explore All Courses →
+
+                </a>
+
+            </section>
+
+
+            <!-- Dashboard Footer -->
+            <footer class="workspace-footer">
+
+                <p>
+                    &copy; 2026 SkillSync AI. All rights reserved.
+                </p>
+
+                <div>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="products.html">Products</a>
+
+                    <a href="demo.html">Support</a>
+
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
