@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='93' font-size='125' text-anchor='middle' fill='%232563eb'%3E✺%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="style.css">
     <title>My Courses | SkillSync AI</title>
 </head>
@@ -14,7 +14,6 @@
     <!-- Dashboard Navigation Bar -->
     <header class="workspace-navbar">
 
-        <!-- Logo -->
         <h2>
             <a href="index.html" class="brand-link">
                 <span class="logo-icon">✺</span> SkillSync AI
@@ -39,36 +38,34 @@
                 Home
             </a>
 
-            <button class="workspace-notification"
-                    type="button"
-                    aria-label="Notifications">
+            <a href="notifications.html"
+               class="workspace-notification"
+               aria-label="Notifications">
 
                 ♧
-
                 <span class="notification-dot"></span>
 
-            </button>
+            </a>
 
-            <button class="workspace-avatar"
-                    type="button"
-                    aria-label="User profile">
+            <a href="profile.html"
+               class="workspace-avatar"
+               aria-label="My Profile">
 
                 SV
 
-            </button>
+            </a>
 
         </div>
 
     </header>
 
-
     <!-- Main Workspace -->
     <div class="workspace-layout">
-
 
         <!-- Dashboard Sidebar -->
         <aside class="workspace-sidebar">
 
+            <!-- User Information -->
             <div class="workspace-user">
 
                 <div class="workspace-user-avatar">
@@ -84,7 +81,6 @@
                 </div>
 
             </div>
-
 
             <!-- Sidebar Navigation -->
             <nav class="workspace-menu">
@@ -112,7 +108,7 @@
 
                 </a>
 
-                <a href="index.html#schedule"
+                <a href="schedule.html"
                    class="workspace-menu-item">
 
                     <span class="workspace-menu-icon">▦</span>
@@ -121,7 +117,7 @@
 
                 </a>
 
-                <a href="index.html#achievements"
+                <a href="achievements.html"
                    class="workspace-menu-item">
 
                     <span class="workspace-menu-icon">☆</span>
@@ -130,12 +126,12 @@
 
                 </a>
 
-
+                <!-- Analytics Navigation -->
                 <p class="workspace-menu-title">
                     ANALYTICS
                 </p>
 
-                <a href="index.html#progress"
+                <a href="progress.html"
                    class="workspace-menu-item">
 
                     <span class="workspace-menu-icon">▥</span>
@@ -144,16 +140,18 @@
 
                 </a>
 
-                <a href="index.html#messages"
+                <a href="messages.html"
                    class="workspace-menu-item">
 
                     <span class="workspace-menu-icon">✉</span>
 
                     Messages
 
+                    <span class="sidebar-message-count">3</span>
+
                 </a>
 
-                <a href="index.html#analytics"
+                <a href="analytics.html"
                    class="workspace-menu-item">
 
                     <span class="workspace-menu-icon">◉</span>
@@ -162,8 +160,32 @@
 
                 </a>
 
-            </nav>
+                <!-- Account Navigation -->
+                <p class="workspace-menu-title">
+                    ACCOUNT
+                </p>
 
+                <a href="profile.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">◎</span>
+
+                    My Profile
+
+                </a>
+
+                <a href="notifications.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">♧</span>
+
+                    Notifications
+
+                    <span class="sidebar-message-count">3</span>
+
+                </a>
+
+            </nav>
 
             <!-- Sidebar Bottom Section -->
             <div class="workspace-sidebar-bottom">
@@ -197,10 +219,8 @@
 
         </aside>
 
-
         <!-- Main Content -->
         <main class="workspace-main">
-
 
             <!-- Breadcrumb Navigation -->
             <div class="workspace-breadcrumb">
@@ -214,7 +234,6 @@
                 <span>My Courses</span>
 
             </div>
-
 
             <!-- Page Heading -->
             <section class="my-courses-heading">
@@ -235,17 +254,13 @@
                 </div>
 
                 <a href="courses.html" class="workspace-primary-btn">
-
                     + New Course
-
                 </a>
 
             </section>
 
-
             <!-- Statistics Cards -->
             <section class="enrolled-stats">
-
 
                 <!-- Total Courses -->
                 <article class="enrolled-stat">
@@ -268,7 +283,6 @@
 
                 </article>
 
-
                 <!-- In Progress -->
                 <article class="enrolled-stat">
 
@@ -290,8 +304,7 @@
 
                 </article>
 
-
-                <!-- Completed -->
+                <!-- Completed Courses -->
                 <article class="enrolled-stat">
 
                     <div class="enrolled-stat-top">
@@ -311,7 +324,6 @@
                     <p>Completed Courses</p>
 
                 </article>
-
 
                 <!-- Learning Hours -->
                 <article class="enrolled-stat">
@@ -336,7 +348,6 @@
 
             </section>
 
-
             <!-- Continue Learning Banner -->
             <section class="resume-banner">
 
@@ -354,9 +365,7 @@
                     </p>
 
                     <a href="#python-course" class="resume-button">
-
                         View Current Course →
-
                     </a>
 
                 </div>
@@ -372,7 +381,6 @@
                 </div>
 
             </section>
-
 
             <!-- Enrolled Courses Section -->
             <section class="enrolled-section">
@@ -391,36 +399,30 @@
                             aria-label="Sort courses">
 
                         <option>Recently Accessed</option>
-
                         <option>Recently Enrolled</option>
-
                         <option>Highest Progress</option>
-
                         <option>Course Name</option>
 
                     </select>
 
                 </div>
 
-
                 <!-- CSS-only Filter Controls -->
                 <div class="enrolled-filter">
 
-
                     <!-- Radio Inputs -->
                     <input type="radio"
-                           name="course-filter"
                            id="filter-all"
+                           name="course-filter"
                            checked>
 
                     <input type="radio"
-                           name="course-filter"
-                           id="filter-progress">
+                           id="filter-progress"
+                           name="course-filter">
 
                     <input type="radio"
-                           name="course-filter"
-                           id="filter-completed">
-
+                           id="filter-completed"
+                           name="course-filter">
 
                     <!-- Filter Labels -->
                     <div class="enrolled-tabs">
@@ -439,10 +441,8 @@
 
                     </div>
 
-
                     <!-- Courses Container -->
                     <div class="enrolled-container">
-
 
                         <!-- Course 1 -->
                         <article class="enrolled-card in-progress"
@@ -475,7 +475,6 @@
                                 <div class="enrolled-meta">
 
                                     <span>◷ 6 Hours</span>
-
                                     <span>▤ 24 Lessons</span>
 
                                 </div>
@@ -511,7 +510,6 @@
 
                         </article>
 
-
                         <!-- Course 2 -->
                         <article class="enrolled-card in-progress">
 
@@ -530,7 +528,7 @@
                             <div class="enrolled-card-content">
 
                                 <span class="enrolled-category">
-                                    DEVELOPMENT
+                                    WEB DEVELOPMENT
                                 </span>
 
                                 <h3>Web Development Bootcamp</h3>
@@ -542,7 +540,6 @@
                                 <div class="enrolled-meta">
 
                                     <span>◷ 24 Hours</span>
-
                                     <span>▤ 24 Lessons</span>
 
                                 </div>
@@ -578,7 +575,6 @@
 
                         </article>
 
-
                         <!-- Course 3 -->
                         <article class="enrolled-card in-progress">
 
@@ -597,7 +593,7 @@
                             <div class="enrolled-card-content">
 
                                 <span class="enrolled-category">
-                                    ARTIFICIAL INTELLIGENCE
+                                    AI &amp; ML
                                 </span>
 
                                 <h3>Machine Learning Essentials</h3>
@@ -609,7 +605,6 @@
                                 <div class="enrolled-meta">
 
                                     <span>◷ 12 Hours</span>
-
                                     <span>▤ 20 Lessons</span>
 
                                 </div>
@@ -645,7 +640,6 @@
 
                         </article>
 
-
                         <!-- Course 4 -->
                         <article class="enrolled-card in-progress">
 
@@ -664,7 +658,7 @@
                             <div class="enrolled-card-content">
 
                                 <span class="enrolled-category">
-                                    DESIGN
+                                    UI/UX DESIGN
                                 </span>
 
                                 <h3>UI/UX Design with Figma</h3>
@@ -676,7 +670,6 @@
                                 <div class="enrolled-meta">
 
                                     <span>◷ 8 Hours</span>
-
                                     <span>▤ 20 Lessons</span>
 
                                 </div>
@@ -712,7 +705,6 @@
 
                         </article>
 
-
                         <!-- Course 5 -->
                         <article class="enrolled-card completed">
 
@@ -743,7 +735,6 @@
                                 <div class="enrolled-meta">
 
                                     <span>◷ 14 Hours</span>
-
                                     <span>▤ 20 Lessons</span>
 
                                 </div>
@@ -779,7 +770,6 @@
 
                         </article>
 
-
                         <!-- Course 6 -->
                         <article class="enrolled-card completed">
 
@@ -798,7 +788,7 @@
                             <div class="enrolled-card-content">
 
                                 <span class="enrolled-category">
-                                    ARTIFICIAL INTELLIGENCE
+                                    AI &amp; ML
                                 </span>
 
                                 <h3>Deep Learning Specialization</h3>
@@ -810,7 +800,6 @@
                                 <div class="enrolled-meta">
 
                                     <span>◷ 30 Hours</span>
-
                                     <span>▤ 30 Lessons</span>
 
                                 </div>
@@ -852,7 +841,6 @@
 
             </section>
 
-
             <!-- Explore More Courses Section -->
             <section class="enrolled-explore">
 
@@ -868,13 +856,10 @@
                 </div>
 
                 <a href="courses.html" class="workspace-primary-btn">
-
                     Explore All Courses →
-
                 </a>
 
             </section>
-
 
             <!-- Dashboard Footer -->
             <footer class="workspace-footer">
@@ -886,9 +871,7 @@
                 <div>
 
                     <a href="index.html">Home</a>
-
                     <a href="products.html">Products</a>
-
                     <a href="demo.html">Support</a>
 
                 </div>

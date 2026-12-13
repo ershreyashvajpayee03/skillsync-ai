@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='93' font-size='125' text-anchor='middle' fill='%232563eb'%3E✺%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <title>Notifications | SkillSync AI</title>
+</head>
+
+<body class="notifications-page">
+
+    <!-- Workspace Navigation Bar -->
+    <header class="workspace-navbar">
+
+        <h2>
+            <a href="index.html" class="brand-link">
+                <span class="logo-icon">✺</span> SkillSync AI
+            </a>
+        </h2>
+
+        <div class="workspace-search">
+
+            <span>⌕</span>
+
+            <input type="search"
+                   placeholder="Search anything..."
+                   aria-label="Search dashboard">
+
+        </div>
+
+        <div class="workspace-actions">
+
+            <a href="index.html" class="workspace-home">
+                Home
+            </a>
+
+            <a href="notifications.html"
+               class="workspace-notification notification-active"
+               aria-label="Notifications"
+               aria-current="page">
+
+                ♧
+                <span class="notification-dot"></span>
+
+            </a>
+
+            <a href="profile.html"
+               class="workspace-avatar"
+               aria-label="My Profile">
+
+                SV
+
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="workspace-layout">
+
+        <!-- Workspace Sidebar -->
+        <aside class="workspace-sidebar">
+
+            <div class="workspace-user">
+
+                <div class="workspace-user-avatar">
+                    SV
+                </div>
+
+                <div class="workspace-user-info">
+
+                    <h3>Shreyash</h3>
+
+                    <p>Student Account</p>
+
+                </div>
+
+            </div>
+
+            <!-- Sidebar Navigation -->
+            <nav class="workspace-menu">
+
+                <p class="workspace-menu-title">
+                    WORKSPACE
+                </p>
+
+                <a href="index.html#dashboard"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">⌂</span>
+                    Dashboard
+
+                </a>
+
+                <a href="my-courses.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">▤</span>
+                    My Courses
+
+                </a>
+
+                <a href="schedule.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">▦</span>
+                    Schedule
+
+                </a>
+
+                <a href="achievements.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">☆</span>
+                    Achievements
+
+                </a>
+
+                <p class="workspace-menu-title">
+                    ANALYTICS
+                </p>
+
+                <a href="progress.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">▥</span>
+                    My Progress
+
+                </a>
+
+                <a href="messages.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">✉</span>
+                    Messages
+
+                    <span class="sidebar-message-count">3</span>
+
+                </a>
+
+                <a href="analytics.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">◉</span>
+                    Analytics
+
+                </a>
+
+                <p class="workspace-menu-title">
+                    ACCOUNT
+                </p>
+
+                <a href="profile.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">◎</span>
+                    My Profile
+
+                </a>
+
+                <a href="notifications.html"
+                   class="workspace-menu-item active"
+                   aria-current="page">
+
+                    <span class="workspace-menu-icon">♧</span>
+                    Notifications
+
+                    <span class="sidebar-message-count">3</span>
+
+                </a>
+
+            </nav>
+
+            <!-- Sidebar Bottom -->
+            <div class="workspace-sidebar-bottom">
+
+                <div class="workspace-upgrade">
+
+                    <span>✦</span>
+
+                    <h3>Unlock more features</h3>
+
+                    <p>
+                        Upgrade your learning experience
+                        with SkillSync Pro.
+                    </p>
+
+                    <a href="pricing.html">
+                        View Plans →
+                    </a>
+
+                </div>
+
+                <a href="login.html" class="workspace-logout">
+
+                    <span>⇥</span>
+                    Log Out
+
+                </a>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Page Content -->
+        <main class="workspace-main">
+
+            <!-- Breadcrumb Navigation -->
+            <div class="workspace-breadcrumb">
+
+                <a href="index.html#dashboard">
+                    Dashboard
+                </a>
+
+                <span>›</span>
+
+                <span>Notifications</span>
+
+            </div>
+
+            <!-- Page Heading -->
+            <section class="notifications-heading">
+
+                <div>
+
+                    <span class="notifications-tag">
+                        STAY UP TO DATE
+                    </span>
+
+                    <h1>Notifications</h1>
+
+                    <p>
+                        Stay informed about your courses,
+                        upcoming deadlines and learning achievements.
+                    </p>
+
+                </div>
+
+                <a href="#notification-preferences"
+                   class="workspace-primary-btn">
+
+                    ⚙ Preferences
+
+                </a>
+
+            </section>
+
+            <!-- Notification Statistics -->
+            <section class="notification-stats">
+
+                <!-- Total Notifications -->
+                <article class="notification-stat">
+
+                    <span class="notification-stat-icon notice-blue">
+                        ♧
+                    </span>
+
+                    <div>
+
+                        <h2>8</h2>
+
+                        <p>Total Notifications</p>
+
+                    </div>
+
+                </article>
+
+                <!-- Unread Notifications -->
+                <article class="notification-stat">
+
+                    <span class="notification-stat-icon notice-orange">
+                        ✉
+                    </span>
+
+                    <div>
+
+                        <h2>3</h2>
+
+                        <p>Unread Notifications</p>
+
+                    </div>
+
+                </article>
+
+                <!-- Read Notifications -->
+                <article class="notification-stat">
+
+                    <span class="notification-stat-icon notice-green">
+                        ✓
+                    </span>
+
+                    <div>
+
+                        <h2>5</h2>
+
+                        <p>Read Notifications</p>
+
+                    </div>
+
+                </article>
+
+                <!-- Upcoming Reminders -->
+                <article class="notification-stat">
+
+                    <span class="notification-stat-icon notice-purple">
+                        ◷
+                    </span>
+
+                    <div>
+
+                        <h2>2</h2>
+
+                        <p>Upcoming Reminders</p>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Notification Summary Banner -->
+            <section class="notification-banner">
+
+                <div class="notification-banner-content">
+
+                    <span class="notification-banner-tag">
+                        ✦ YOUR LEARNING UPDATES
+                    </span>
+
+                    <h2>You're connected to your learning journey.</h2>
+
+                    <p>
+                        You have 3 unread notifications.
+                        Explore your latest updates and stay
+                        informed about upcoming activities.
+                    </p>
+
+                    <a href="#recent-notifications"
+                       class="notification-white-btn">
+
+                        View Notifications ↓
+
+                    </a>
+
+                </div>
+
+                <div class="notification-banner-symbol"
+                     aria-hidden="true">
+
+                    🔔
+
+                </div>
+
+            </section>
+
+            <!-- Recent Notifications -->
+            <section class="notification-center"
+                     id="recent-notifications">
+
+                <div class="notification-center-heading">
+
+                    <div>
+
+                        <h2>Recent Notifications</h2>
+
+                        <p>
+                            View your latest learning updates.
+                        </p>
+
+                    </div>
+
+                    <a href="#notification-preferences"
+                       class="notification-text-link">
+
+                        Manage Notifications ⚙
+
+                    </a>
+
+                </div>
+
+                <!-- CSS-only Notification Filters -->
+                <div class="notification-filter">
+
+                    <!-- Filter Radio Inputs -->
+                    <input type="radio"
+                           id="notice-all"
+                           name="notice-filter"
+                           checked>
+
+                    <input type="radio"
+                           id="notice-unread"
+                           name="notice-filter">
+
+                    <input type="radio"
+                           id="notice-read"
+                           name="notice-filter">
+
+                    <input type="radio"
+                           id="notice-courses"
+                           name="notice-filter">
+
+                    <input type="radio"
+                           id="notice-reminders"
+                           name="notice-filter">
+
+                    <input type="radio"
+                           id="notice-achievements"
+                           name="notice-filter">
+
+                    <!-- Filter Tabs -->
+                    <div class="notification-tabs">
+
+                        <label for="notice-all">
+                            All (8)
+                        </label>
+
+                        <label for="notice-unread">
+                            Unread (3)
+                        </label>
+
+                        <label for="notice-read">
+                            Read (5)
+                        </label>
+
+                        <label for="notice-courses">
+                            Courses
+                        </label>
+
+                        <label for="notice-reminders">
+                            Reminders
+                        </label>
+
+                        <label for="notice-achievements">
+                            Achievements
+                        </label>
+
+                    </div>
+
+                    <!-- Notification List -->
+                    <div class="notification-list">
+
+                        <!-- Notification 1 -->
+                        <article class="notice-item notice-unread notice-course">
+
+                            <div class="notice-icon notice-blue">
+                                ▤
+                            </div>
+
+                            <div class="notice-content">
+
+                                <div class="notice-title-row">
+
+                                    <h3>New lesson available</h3>
+
+                                    <span class="notice-category">
+                                        COURSE
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    A new lesson is available in
+                                    Python Fundamentals.
+                                    Continue exploring programming concepts.
+                                </p>
+
+                                <div class="notice-meta">
+
+                                    <time datetime="2026-12-13">
+                                        13 December 2026
+                                    </time>
+
+                                    <a href="my-courses.html">
+                                        View Course →
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <span class="notice-unread-dot"
+                                  aria-label="Unread">
+                            </span>
+
+                        </article>
+
+                        <!-- Notification 2 -->
+                        <article class="notice-item notice-unread notice-reminder">
+
+                            <div class="notice-icon notice-orange">
+                                ▦
+                            </div>
+
+                            <div class="notice-content">
+
+                                <div class="notice-title-row">
+
+                                    <h3>Upcoming assignment deadline</h3>
+
+                                    <span class="notice-category">
+                                        REMINDER
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    Your Data Structures in C assignment
+                                    is due on 16 December 2026.
+                                    Review the requirements before submission.
+                                </p>
+
+                                <div class="notice-meta">
+
+                                    <time datetime="2026-12-13">
+                                        13 December 2026
+                                    </time>
+
+                                    <a href="schedule.html">
+                                        View Schedule →
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <span class="notice-unread-dot"
+                                  aria-label="Unread">
+                            </span>
+
+                        </article>
+
+                        <!-- Notification 3 -->
+                        <article class="notice-item notice-unread notice-message">
+
+                            <div class="notice-icon notice-purple">
+                                ✉
+                            </div>
+
+                            <div class="notice-content">
+
+                                <div class="notice-title-row">
+
+                                    <h3>New message from James Carter</h3>
+
+                                    <span class="notice-category">
+                                        MESSAGE
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    Great work on your assignment!
+                                    Keep practising at your own pace.
+                                </p>
+
+                                <div class="notice-meta">
+
+                                    <time datetime="2026-12-13">
+                                        13 December 2026
+                                    </time>
+
+                                    <a href="messages.html">
+                                        Open Messages →
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <span class="notice-unread-dot"
+                                  aria-label="Unread">
+                            </span>
+
+                        </article>
+
+                        <!-- Notification 4 -->
+                        <article class="notice-item notice-read notice-course">
+
+                            <div class="notice-icon notice-green">
+                                ▥
+                            </div>
+
+                            <div class="notice-content">
+
+                                <div class="notice-title-row">
+
+                                    <h3>Weekly progress report</h3>
+
+                                    <span class="notice-category">
+                                        PROGRESS
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    Your weekly learning summary is ready.
+                                    Explore your completed lessons and
+                                    learning statistics.
+                                </p>
+
+                                <div class="notice-meta">
+
+                                    <time datetime="2026-12-12">
+                                        12 December 2026
+                                    </time>
+
+                                    <a href="progress.html">
+                                        View Progress →
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <span class="notice-read-symbol"
+                                  aria-label="Read">
+
+                                ✓
+
+                            </span>
+
+                        </article>
+
+                        <!-- Notification 5 -->
+                        <article class="notice-item notice-read notice-reminder">
+
+                            <div class="notice-icon notice-orange">
+                                ◷
+                            </div>
+
+                            <div class="notice-content">
+
+                                <div class="notice-title-row">
+
+                                    <h3>Upcoming UI/UX workshop</h3>
+
+                                    <span class="notice-category">
+                                        REMINDER
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    A UI/UX Design Workshop is scheduled
+                                    for 18 December 2026 at 2:00 PM.
+                                </p>
+
+                                <div class="notice-meta">
+
+                                    <time datetime="2026-12-11">
+                                        11 December 2026
+                                    </time>
+
+                                    <a href="schedule.html">
+                                        View Workshop →
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <span class="notice-read-symbol"
+                                  aria-label="Read">
+
+                                ✓
+
+                            </span>
+
+                        </article>
+
+                        <!-- Notification 6 -->
+                        <article class="notice-item notice-read notice-achievement">
+
+                            <div class="notice-icon notice-gold">
+                                ★
+                            </div>
+
+                            <div class="notice-content">
+
+                                <div class="notice-title-row">
+
+                                    <h3>Achievement unlocked!</h3>
+
+                                    <span class="notice-category">
+                                        ACHIEVEMENT
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    Congratulations! You earned the
+                                    Course Champion badge and received
+                                    250 skill points.
+                                </p>
+
+                                <div class="notice-meta">
+
+                                    <time datetime="2026-12-10">
+                                        10 December 2026
+                                    </time>
+
+                                    <a href="achievements.html">
+                                        View Achievement →
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <span class="notice-read-symbol"
+                                  aria-label="Read">
+
+                                ✓
+
+                            </span>
+
+                        </article>
+
+                        <!-- Notification 7 -->
+                        <article class="notice-item notice-read notice-achievement">
+
+                            <div class="notice-icon notice-green">
+                                ▤
+                            </div>
+
+                            <div class="notice-content">
+
+                                <div class="notice-title-row">
+
+                                    <h3>New certificate earned</h3>
+
+                                    <span class="notice-category">
+                                        CERTIFICATE
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    You completed Deep Learning
+                                    Specialization. Your sample certificate
+                                    is available on the Achievements page.
+                                </p>
+
+                                <div class="notice-meta">
+
+                                    <time datetime="2026-12-10">
+                                        10 December 2026
+                                    </time>
+
+                                    <a href="achievements.html#certificates">
+                                        View Certificate →
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <span class="notice-read-symbol"
+                                  aria-label="Read">
+
+                                ✓
+
+                            </span>
+
+                        </article>
+
+                        <!-- Notification 8 -->
+                        <article class="notice-item notice-read notice-announcement">
+
+                            <div class="notice-icon notice-blue">
+                                ✦
+                            </div>
+
+                            <div class="notice-content">
+
+                                <div class="notice-title-row">
+
+                                    <h3>Welcome to SkillSync AI</h3>
+
+                                    <span class="notice-category">
+                                        ANNOUNCEMENT
+                                    </span>
+
+                                </div>
+
+                                <p>
+                                    Discover intelligent learning tools,
+                                    interactive courses and a personalised
+                                    student dashboard.
+                                </p>
+
+                                <div class="notice-meta">
+
+                                    <time datetime="2026-12-08">
+                                        8 December 2026
+                                    </time>
+
+                                    <a href="products.html">
+                                        Explore Features →
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                            <span class="notice-read-symbol"
+                                  aria-label="Read">
+
+                                ✓
+
+                            </span>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- Notification List Footer -->
+                <div class="notification-list-footer">
+
+                    <span>✓</span>
+
+                    <p>
+                        You've reached the end of your notifications.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- Upcoming Reminders -->
+            <section class="notification-reminders-section">
+
+                <div class="notification-section-heading">
+
+                    <div>
+
+                        <h2>Upcoming Reminders</h2>
+
+                        <p>
+                            Keep track of your upcoming learning activities.
+                        </p>
+
+                    </div>
+
+                    <a href="schedule.html"
+                       class="notification-text-link">
+
+                        View Calendar →
+
+                    </a>
+
+                </div>
+
+                <div class="reminder-cards">
+
+                    <!-- Reminder 1 -->
+                    <article class="notification-reminder-card">
+
+                        <div class="reminder-date">
+
+                            <strong>16</strong>
+
+                            <span>DEC</span>
+
+                        </div>
+
+                        <div class="reminder-information">
+
+                            <span class="reminder-type reminder-assignment">
+                                ASSIGNMENT
+                            </span>
+
+                            <h3>Array Assignment</h3>
+
+                            <p>Data Structures in C</p>
+
+                            <a href="schedule.html">
+                                View Details →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Reminder 2 -->
+                    <article class="notification-reminder-card">
+
+                        <div class="reminder-date reminder-purple-date">
+
+                            <strong>18</strong>
+
+                            <span>DEC</span>
+
+                        </div>
+
+                        <div class="reminder-information">
+
+                            <span class="reminder-type reminder-workshop">
+                                WORKSHOP
+                            </span>
+
+                            <h3>UI/UX Design Workshop</h3>
+
+                            <p>Figma · 2:00 PM</p>
+
+                            <a href="schedule.html">
+                                View Details →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Notification Preferences -->
+            <section class="notification-preferences-panel"
+                     id="notification-preferences">
+
+                <div class="notification-section-heading">
+
+                    <div>
+
+                        <span class="notifications-tag">
+                            CUSTOMISE YOUR EXPERIENCE
+                        </span>
+
+                        <h2>Notification Preferences</h2>
+
+                        <p>
+                            Choose which learning updates
+                            you would like to receive.
+                        </p>
+
+                    </div>
+
+                    <span class="notification-preferences-icon">
+                        ⚙
+                    </span>
+
+                </div>
+
+                <!-- Preference Form -->
+                <form class="notification-preference-form">
+
+                    <div class="notification-preference-list">
+
+                        <!-- Course Updates -->
+                        <div class="notification-preference-item">
+
+                            <div class="notice-icon notice-blue">
+                                ▤
+                            </div>
+
+                            <div class="notification-preference-text">
+
+                                <h3>Course Updates</h3>
+
+                                <p>
+                                    New lessons, course content
+                                    and instructor announcements.
+                                </p>
+
+                            </div>
+
+                            <label class="profile-switch">
+
+                                <input type="checkbox"
+                                       aria-label="Course updates"
+                                       checked>
+
+                                <span class="profile-switch-slider"></span>
+
+                            </label>
+
+                        </div>
+
+                        <!-- Assignment Reminders -->
+                        <div class="notification-preference-item">
+
+                            <div class="notice-icon notice-orange">
+                                ▦
+                            </div>
+
+                            <div class="notification-preference-text">
+
+                                <h3>Assignment Reminders</h3>
+
+                                <p>
+                                    Upcoming assignments,
+                                    assessments and scheduled activities.
+                                </p>
+
+                            </div>
+
+                            <label class="profile-switch">
+
+                                <input type="checkbox"
+                                       aria-label="Assignment reminders"
+                                       checked>
+
+                                <span class="profile-switch-slider"></span>
+
+                            </label>
+
+                        </div>
+
+                        <!-- Message Notifications -->
+                        <div class="notification-preference-item">
+
+                            <div class="notice-icon notice-purple">
+                                ✉
+                            </div>
+
+                            <div class="notification-preference-text">
+
+                                <h3>Message Notifications</h3>
+
+                                <p>
+                                    Updates from instructors
+                                    and the support team.
+                                </p>
+
+                            </div>
+
+                            <label class="profile-switch">
+
+                                <input type="checkbox"
+                                       aria-label="Message notifications"
+                                       checked>
+
+                                <span class="profile-switch-slider"></span>
+
+                            </label>
+
+                        </div>
+
+                        <!-- Achievement Alerts -->
+                        <div class="notification-preference-item">
+
+                            <div class="notice-icon notice-gold">
+                                ★
+                            </div>
+
+                            <div class="notification-preference-text">
+
+                                <h3>Achievement Alerts</h3>
+
+                                <p>
+                                    New badges, certificates
+                                    and learning milestones.
+                                </p>
+
+                            </div>
+
+                            <label class="profile-switch">
+
+                                <input type="checkbox"
+                                       aria-label="Achievement alerts"
+                                       checked>
+
+                                <span class="profile-switch-slider"></span>
+
+                            </label>
+
+                        </div>
+
+                        <!-- Weekly Progress Reports -->
+                        <div class="notification-preference-item">
+
+                            <div class="notice-icon notice-green">
+                                ▥
+                            </div>
+
+                            <div class="notification-preference-text">
+
+                                <h3>Weekly Progress Reports</h3>
+
+                                <p>
+                                    Summaries of learning activity
+                                    and course completion.
+                                </p>
+
+                            </div>
+
+                            <label class="profile-switch">
+
+                                <input type="checkbox"
+                                       aria-label="Weekly progress reports">
+
+                                <span class="profile-switch-slider"></span>
+
+                            </label>
+
+                        </div>
+
+                        <!-- Platform News -->
+                        <div class="notification-preference-item">
+
+                            <div class="notice-icon notice-blue">
+                                ✦
+                            </div>
+
+                            <div class="notification-preference-text">
+
+                                <h3>Platform News and Offers</h3>
+
+                                <p>
+                                    Information about new features,
+                                    subscription plans and announcements.
+                                </p>
+
+                            </div>
+
+                            <label class="profile-switch">
+
+                                <input type="checkbox"
+                                       aria-label="Platform news and offers">
+
+                                <span class="profile-switch-slider"></span>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Notification Delivery Methods -->
+                    <div class="notification-delivery">
+
+                        <h3>Notification Delivery</h3>
+
+                        <p>
+                            Select your preferred notification channels.
+                        </p>
+
+                        <div class="notification-delivery-options">
+
+                            <label class="notification-delivery-option">
+
+                                <input type="checkbox" checked>
+
+                                <span>In-App Notifications</span>
+
+                            </label>
+
+                            <label class="notification-delivery-option">
+
+                                <input type="checkbox" checked>
+
+                                <span>Email Notifications</span>
+
+                            </label>
+
+                            <label class="notification-delivery-option">
+
+                                <input type="checkbox">
+
+                                <span>Browser Notifications</span>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="notification-preference-actions">
+
+                        <button type="reset"
+                                class="notification-reset-button">
+
+                            Reset Preferences
+
+                        </button>
+
+                        <button type="button"
+                                class="workspace-primary-btn notification-disabled"
+                                disabled>
+
+                            Save Preferences
+
+                        </button>
+
+                    </div>
+
+                    <p class="notification-preference-note">
+
+                        Preferences are interactive demonstration controls.
+                        No notifications are sent, and settings are not
+                        stored permanently.
+
+                        <a href="profile.html#account-preferences">
+                            View Account Preferences →
+                        </a>
+
+                    </p>
+
+                </form>
+
+            </section>
+
+            <!-- Help Banner -->
+            <section class="notification-help-banner">
+
+                <div>
+
+                    <h2>Stay informed. Stay organised.</h2>
+
+                    <p>
+                        Manage your learning schedule and explore
+                        the latest updates from SkillSync AI.
+                    </p>
+
+                </div>
+
+                <a href="schedule.html"
+                   class="notification-white-btn">
+
+                    My Schedule →
+
+                </a>
+
+            </section>
+
+            <!-- Workspace Footer -->
+            <footer class="workspace-footer">
+
+                <p>
+                    &copy; 2026 SkillSync AI. All rights reserved.
+                </p>
+
+                <div>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="products.html">Products</a>
+
+                    <a href="demo.html">Support</a>
+
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='93' font-size='125' text-anchor='middle' fill='%232563eb'%3E✺%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <title>Schedule | SkillSync AI</title>
+</head>
+
+<body class="schedule-page">
+
+    <!-- Workspace Navigation Bar -->
+    <header class="workspace-navbar">
+
+        <h2>
+            <a href="index.html" class="brand-link">
+                <span class="logo-icon">✺</span> SkillSync AI
+            </a>
+        </h2>
+
+        <div class="workspace-search">
+
+            <span>⌕</span>
+
+            <input type="search"
+                   placeholder="Search anything..."
+                   aria-label="Search dashboard">
+
+        </div>
+
+        <div class="workspace-actions">
+
+            <a href="index.html" class="workspace-home">
+                Home
+            </a>
+
+            <a href="notifications.html"
+               class="workspace-notification"
+               aria-label="Notifications">
+
+                ♧
+                <span class="notification-dot"></span>
+
+            </a>
+
+            <a href="profile.html"
+               class="workspace-avatar"
+               aria-label="My Profile">
+
+                SV
+
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="workspace-layout">
+
+        <!-- Sidebar -->
+        <aside class="workspace-sidebar">
+
+            <div class="workspace-user">
+
+                <div class="workspace-user-avatar">
+                    SV
+                </div>
+
+                <div class="workspace-user-info">
+
+                    <h3>Shreyash</h3>
+
+                    <p>Student Account</p>
+
+                </div>
+
+            </div>
+
+            <!-- Sidebar Navigation -->
+            <nav class="workspace-menu">
+
+                <p class="workspace-menu-title">
+                    WORKSPACE
+                </p>
+
+                <a href="index.html#dashboard"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">⌂</span>
+                    Dashboard
+
+                </a>
+
+                <a href="my-courses.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">▤</span>
+                    My Courses
+
+                </a>
+
+                <a href="schedule.html"
+                   class="workspace-menu-item active"
+                   aria-current="page">
+
+                    <span class="workspace-menu-icon">▦</span>
+                    Schedule
+
+                </a>
+
+                <a href="achievements.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">☆</span>
+                    Achievements
+
+                </a>
+
+                <p class="workspace-menu-title">
+                    ANALYTICS
+                </p>
+
+                <a href="progress.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">▥</span>
+                    My Progress
+
+                </a>
+
+                <a href="messages.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">✉</span>
+                    Messages
+
+                    <span class="sidebar-message-count">3</span>
+
+                </a>
+
+                <a href="analytics.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">◉</span>
+                    Analytics
+
+                </a>
+
+                <p class="workspace-menu-title">
+                    ACCOUNT
+                </p>
+
+                <a href="profile.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">◎</span>
+                    My Profile
+
+                </a>
+
+                <a href="notifications.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">♧</span>
+                    Notifications
+
+                    <span class="sidebar-message-count">3</span>
+
+                </a>
+
+            </nav>
+
+            <!-- Sidebar Bottom -->
+            <div class="workspace-sidebar-bottom">
+
+                <div class="workspace-upgrade">
+
+                    <span>✦</span>
+
+                    <h3>Unlock more features</h3>
+
+                    <p>
+                        Upgrade your learning experience
+                        with SkillSync Pro.
+                    </p>
+
+                    <a href="pricing.html">
+                        View Plans →
+                    </a>
+
+                </div>
+
+                <a href="login.html" class="workspace-logout">
+
+                    <span>⇥</span>
+                    Log Out
+
+                </a>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="workspace-main">
+
+            <!-- Breadcrumb -->
+            <div class="workspace-breadcrumb">
+
+                <a href="index.html#dashboard">
+                    Dashboard
+                </a>
+
+                <span>›</span>
+
+                <span>Schedule</span>
+
+            </div>
+
+            <!-- Page Heading -->
+            <section class="schedule-heading">
+
+                <div>
+
+                    <span class="schedule-tag">
+                        PLAN YOUR LEARNING
+                    </span>
+
+                    <h1>My Schedule</h1>
+
+                    <p>
+                        Manage your time, organise your learning
+                        and stay on track with your goals.
+                    </p>
+
+                </div>
+
+                <a href="#add-event" class="workspace-primary-btn">
+                    + Add Event
+                </a>
+
+            </section>
+
+            <!-- Schedule Statistics -->
+            <section class="schedule-stats">
+
+                <!-- Statistic 1 -->
+                <article class="schedule-stat">
+
+                    <div class="schedule-stat-top">
+
+                        <span class="schedule-stat-icon schedule-blue">
+                            ▦
+                        </span>
+
+                        <span class="schedule-stat-label">
+                            SELECTED DAY
+                        </span>
+
+                    </div>
+
+                    <h2>3</h2>
+
+                    <p>Scheduled Activities</p>
+
+                </article>
+
+                <!-- Statistic 2 -->
+                <article class="schedule-stat">
+
+                    <div class="schedule-stat-top">
+
+                        <span class="schedule-stat-icon schedule-orange">
+                            ▤
+                        </span>
+
+                        <span class="schedule-stat-label">
+                            UPCOMING
+                        </span>
+
+                    </div>
+
+                    <h2>5</h2>
+
+                    <p>Pending Tasks</p>
+
+                </article>
+
+                <!-- Statistic 3 -->
+                <article class="schedule-stat">
+
+                    <div class="schedule-stat-top">
+
+                        <span class="schedule-stat-icon schedule-green">
+                            ✓
+                        </span>
+
+                        <span class="schedule-stat-label">
+                            COMPLETED
+                        </span>
+
+                    </div>
+
+                    <h2>8</h2>
+
+                    <p>Completed Activities</p>
+
+                </article>
+
+                <!-- Statistic 4 -->
+                <article class="schedule-stat">
+
+                    <div class="schedule-stat-top">
+
+                        <span class="schedule-stat-icon schedule-purple">
+                            ◷
+                        </span>
+
+                        <span class="schedule-stat-label">
+                            THIS WEEK
+                        </span>
+
+                    </div>
+
+                    <h2>12h</h2>
+
+                    <p>Scheduled Study Hours</p>
+
+                </article>
+
+            </section>
+
+            <!-- Main Calendar Layout -->
+            <section class="schedule-container">
+
+                <!-- Calendar Card -->
+                <div class="calendar-card">
+
+                    <!-- Calendar Heading -->
+                    <div class="calendar-header">
+
+                        <div>
+
+                            <h2>December 2026</h2>
+
+                            <p>Monthly learning calendar</p>
+
+                        </div>
+
+                        <div class="calendar-controls">
+
+                            <button type="button"
+                                    aria-label="Previous month"
+                                    disabled>
+                                ‹
+                            </button>
+
+                            <button type="button"
+                                    class="calendar-today">
+                                Month
+                            </button>
+
+                            <button type="button"
+                                    aria-label="Next month"
+                                    disabled>
+                                ›
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Calendar Grid -->
+                    <div class="calendar-grid">
+
+                        <!-- Weekday Names -->
+                        <div class="calendar-weekday">Mon</div>
+                        <div class="calendar-weekday">Tue</div>
+                        <div class="calendar-weekday">Wed</div>
+                        <div class="calendar-weekday">Thu</div>
+                        <div class="calendar-weekday">Fri</div>
+                        <div class="calendar-weekday">Sat</div>
+                        <div class="calendar-weekday">Sun</div>
+
+                        <!-- Week 1 -->
+                        <div class="calendar-day other-month">
+                            30
+                        </div>
+
+                        <div class="calendar-day">1</div>
+
+                        <div class="calendar-day">2</div>
+
+                        <div class="calendar-day">
+
+                            3
+
+                            <span class="event-dot event-blue"></span>
+
+                        </div>
+
+                        <div class="calendar-day">4</div>
+
+                        <div class="calendar-day">5</div>
+
+                        <div class="calendar-day">6</div>
+
+                        <!-- Week 2 -->
+                        <div class="calendar-day">
+
+                            7
+
+                            <span class="event-dot event-purple"></span>
+
+                        </div>
+
+                        <div class="calendar-day">8</div>
+
+                        <div class="calendar-day">9</div>
+
+                        <div class="calendar-day">
+
+                            10
+
+                            <span class="event-dot event-orange"></span>
+
+                        </div>
+
+                        <div class="calendar-day">11</div>
+
+                        <div class="calendar-day">12</div>
+
+                        <div class="calendar-day">13</div>
+
+                        <!-- Week 3 -->
+                        <a href="#daily-schedule"
+                           class="calendar-day selected-day"
+                           aria-label="14 December, selected date">
+
+                            14
+
+                            <div class="calendar-dots">
+
+                                <span class="event-dot event-blue"></span>
+
+                                <span class="event-dot event-purple"></span>
+
+                                <span class="event-dot event-orange"></span>
+
+                            </div>
+
+                        </a>
+
+                        <div class="calendar-day">15</div>
+
+                        <div class="calendar-day">
+
+                            16
+
+                            <span class="event-dot event-green"></span>
+
+                        </div>
+
+                        <div class="calendar-day">17</div>
+
+                        <div class="calendar-day">
+
+                            18
+
+                            <span class="event-dot event-blue"></span>
+
+                        </div>
+
+                        <div class="calendar-day">19</div>
+
+                        <div class="calendar-day">20</div>
+
+                        <!-- Week 4 -->
+                        <div class="calendar-day">
+
+                            21
+
+                            <span class="event-dot event-purple"></span>
+
+                        </div>
+
+                        <div class="calendar-day">22</div>
+
+                        <div class="calendar-day">
+
+                            23
+
+                            <span class="event-dot event-orange"></span>
+
+                        </div>
+
+                        <div class="calendar-day">24</div>
+
+                        <div class="calendar-day">25</div>
+
+                        <div class="calendar-day">26</div>
+
+                        <div class="calendar-day">27</div>
+
+                        <!-- Week 5 -->
+                        <div class="calendar-day">28</div>
+
+                        <div class="calendar-day">
+
+                            29
+
+                            <span class="event-dot event-green"></span>
+
+                        </div>
+
+                        <div class="calendar-day">30</div>
+
+                        <div class="calendar-day">31</div>
+
+                        <div class="calendar-day other-month">1</div>
+
+                        <div class="calendar-day other-month">2</div>
+
+                        <div class="calendar-day other-month">3</div>
+
+                    </div>
+
+                    <!-- Calendar Legend -->
+                    <div class="calendar-legend">
+
+                        <div>
+
+                            <span class="event-dot event-blue"></span>
+
+                            Class
+
+                        </div>
+
+                        <div>
+
+                            <span class="event-dot event-purple"></span>
+
+                            Practice
+
+                        </div>
+
+                        <div>
+
+                            <span class="event-dot event-orange"></span>
+
+                            Assessment
+
+                        </div>
+
+                        <div>
+
+                            <span class="event-dot event-green"></span>
+
+                            Assignment
+
+                        </div>
+
+                    </div>
+
+                    <p class="calendar-note">
+                        Illustrative monthly learning schedule.
+                    </p>
+
+                </div>
+
+                <!-- Daily Schedule -->
+                <div class="daily-schedule-card" id="daily-schedule">
+
+                    <div class="daily-heading">
+
+                        <div>
+
+                            <h2>Daily Schedule</h2>
+
+                            <p>Monday, 14 December 2026</p>
+
+                        </div>
+
+                        <span class="daily-date">
+                            14
+                        </span>
+
+                    </div>
+
+                    <div class="daily-events">
+
+                        <!-- Event 1 -->
+                        <article class="daily-event class-event">
+
+                            <span class="daily-event-type">
+                                CLASS
+                            </span>
+
+                            <h3>Python Fundamentals</h3>
+
+                            <p>◷ 10:00 AM – 11:00 AM</p>
+
+                            <p>James Carter · Online Class</p>
+
+                            <a href="my-courses.html#python-course"
+                               class="daily-event-link">
+
+                                View Course →
+
+                            </a>
+
+                        </article>
+
+                        <!-- Event 2 -->
+                        <article class="daily-event practice-event">
+
+                            <span class="daily-event-type">
+                                PRACTICE
+                            </span>
+
+                            <h3>Web Development Practice</h3>
+
+                            <p>◷ 12:30 PM – 1:30 PM</p>
+
+                            <p>HTML &amp; CSS · Self Study</p>
+
+                            <a href="my-courses.html"
+                               class="daily-event-link">
+
+                                View Course →
+
+                            </a>
+
+                        </article>
+
+                        <!-- Event 3 -->
+                        <article class="daily-event assessment-event">
+
+                            <span class="daily-event-type">
+                                ASSESSMENT
+                            </span>
+
+                            <h3>Machine Learning Quiz</h3>
+
+                            <p>◷ 3:00 PM – 4:00 PM</p>
+
+                            <p>20 Questions · Online Quiz</p>
+
+                            <a href="my-courses.html"
+                               class="daily-event-link">
+
+                                View Course →
+
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                    <div class="daily-summary">
+
+                        <span>◷</span>
+
+                        <p>
+                            You have 3 scheduled activities
+                            for this day.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Upcoming Tasks -->
+            <section class="upcoming-section">
+
+                <div class="upcoming-heading">
+
+                    <div>
+
+                        <h2>Upcoming Tasks</h2>
+
+                        <p>
+                            Keep track of assignments and
+                            upcoming deadlines.
+                        </p>
+
+                    </div>
+
+                    <span class="upcoming-count">
+                        5 Pending Tasks
+                    </span>
+
+                </div>
+
+                <div class="upcoming-table-wrapper">
+
+                    <table class="upcoming-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Task</th>
+                                <th>Course</th>
+                                <th>Due Date</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <!-- Task 1 -->
+                            <tr>
+
+                                <td>
+
+                                    <div class="task-name">
+
+                                        <span class="task-icon task-green">
+                                            ▤
+                                        </span>
+
+                                        <div>
+
+                                            <strong>Array Assignment</strong>
+
+                                            <small>Assignment</small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>Data Structures in C</td>
+
+                                <td>16 Dec 2026</td>
+
+                                <td>
+
+                                    <span class="task-priority priority-high">
+                                        High
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="task-status">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Task 2 -->
+                            <tr>
+
+                                <td>
+
+                                    <div class="task-name">
+
+                                        <span class="task-icon task-purple">
+                                            ◈
+                                        </span>
+
+                                        <div>
+
+                                            <strong>Design Workshop</strong>
+
+                                            <small>Workshop</small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>UI/UX Design with Figma</td>
+
+                                <td>18 Dec 2026</td>
+
+                                <td>
+
+                                    <span class="task-priority priority-medium">
+                                        Medium
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="task-status">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Task 3 -->
+                            <tr>
+
+                                <td>
+
+                                    <div class="task-name">
+
+                                        <span class="task-icon task-blue">
+                                            &lt;/&gt;
+                                        </span>
+
+                                        <div>
+
+                                            <strong>Python Practice</strong>
+
+                                            <small>Practice</small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>Python Fundamentals</td>
+
+                                <td>21 Dec 2026</td>
+
+                                <td>
+
+                                    <span class="task-priority priority-low">
+                                        Low
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="task-status">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Task 4 -->
+                            <tr>
+
+                                <td>
+
+                                    <div class="task-name">
+
+                                        <span class="task-icon task-orange">
+                                            ✓
+                                        </span>
+
+                                        <div>
+
+                                            <strong>ML Assessment</strong>
+
+                                            <small>Assessment</small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>Machine Learning Essentials</td>
+
+                                <td>23 Dec 2026</td>
+
+                                <td>
+
+                                    <span class="task-priority priority-high">
+                                        High
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="task-status">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                            <!-- Task 5 -->
+                            <tr>
+
+                                <td>
+
+                                    <div class="task-name">
+
+                                        <span class="task-icon task-green">
+                                            ▦
+                                        </span>
+
+                                        <div>
+
+                                            <strong>Frontend Project</strong>
+
+                                            <small>Project</small>
+
+                                        </div>
+
+                                    </div>
+
+                                </td>
+
+                                <td>Web Development Bootcamp</td>
+
+                                <td>29 Dec 2026</td>
+
+                                <td>
+
+                                    <span class="task-priority priority-medium">
+                                        Medium
+                                    </span>
+
+                                </td>
+
+                                <td>
+
+                                    <span class="task-status">
+                                        Pending
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <!-- Weekly Learning Plan -->
+            <section class="weekly-plan">
+
+                <div class="weekly-plan-heading">
+
+                    <div>
+
+                        <h2>Weekly Learning Plan</h2>
+
+                        <p>14 December – 20 December 2026</p>
+
+                    </div>
+
+                    <span class="weekly-goal">
+                        Goal: 15 Hours
+                    </span>
+
+                </div>
+
+                <!-- Weekly Chart -->
+                <div class="weekly-chart">
+
+                    <!-- Monday -->
+                    <div class="weekly-day">
+
+                        <span class="weekly-hours">3h</span>
+
+                        <div class="weekly-bar-track">
+
+                            <div class="weekly-bar-fill"
+                                 style="--study-height: 75%;">
+                            </div>
+
+                        </div>
+
+                        <span>Mon</span>
+
+                    </div>
+
+                    <!-- Tuesday -->
+                    <div class="weekly-day">
+
+                        <span class="weekly-hours">2h</span>
+
+                        <div class="weekly-bar-track">
+
+                            <div class="weekly-bar-fill"
+                                 style="--study-height: 50%;">
+                            </div>
+
+                        </div>
+
+                        <span>Tue</span>
+
+                    </div>
+
+                    <!-- Wednesday -->
+                    <div class="weekly-day">
+
+                        <span class="weekly-hours">2h</span>
+
+                        <div class="weekly-bar-track">
+
+                            <div class="weekly-bar-fill"
+                                 style="--study-height: 50%;">
+                            </div>
+
+                        </div>
+
+                        <span>Wed</span>
+
+                    </div>
+
+                    <!-- Thursday -->
+                    <div class="weekly-day">
+
+                        <span class="weekly-hours">1h</span>
+
+                        <div class="weekly-bar-track">
+
+                            <div class="weekly-bar-fill"
+                                 style="--study-height: 25%;">
+                            </div>
+
+                        </div>
+
+                        <span>Thu</span>
+
+                    </div>
+
+                    <!-- Friday -->
+                    <div class="weekly-day">
+
+                        <span class="weekly-hours">2h</span>
+
+                        <div class="weekly-bar-track">
+
+                            <div class="weekly-bar-fill"
+                                 style="--study-height: 50%;">
+                            </div>
+
+                        </div>
+
+                        <span>Fri</span>
+
+                    </div>
+
+                    <!-- Saturday -->
+                    <div class="weekly-day">
+
+                        <span class="weekly-hours">2h</span>
+
+                        <div class="weekly-bar-track">
+
+                            <div class="weekly-bar-fill"
+                                 style="--study-height: 50%;">
+                            </div>
+
+                        </div>
+
+                        <span>Sat</span>
+
+                    </div>
+
+                    <!-- Sunday -->
+                    <div class="weekly-day">
+
+                        <span class="weekly-hours">0h</span>
+
+                        <div class="weekly-bar-track">
+
+                            <div class="weekly-bar-fill"
+                                 style="--study-height: 0%;">
+                            </div>
+
+                        </div>
+
+                        <span>Sun</span>
+
+                    </div>
+
+                </div>
+
+                <!-- Weekly Goal Progress -->
+                <div class="weekly-progress-information">
+
+                    <span>Weekly goal scheduled</span>
+
+                    <strong>12 / 15 Hours</strong>
+
+                </div>
+
+                <div class="weekly-progress-track">
+
+                    <div class="weekly-progress-fill"></div>
+
+                </div>
+
+                <p class="weekly-note">
+                    You have planned 80% of your weekly learning goal.
+                </p>
+
+            </section>
+
+            <!-- Add Event Form -->
+            <section class="add-event-section" id="add-event">
+
+                <div class="add-event-heading">
+
+                    <div>
+
+                        <span class="schedule-tag">
+                            STAY ORGANISED
+                        </span>
+
+                        <h2>Add a Learning Event</h2>
+
+                        <p>
+                            Plan a new study session, class
+                            or assignment.
+                        </p>
+
+                    </div>
+
+                    <span class="add-event-icon">
+                        ▦
+                    </span>
+
+                </div>
+
+                <!-- Event Form -->
+                <form class="schedule-event-form"
+                      action="schedule.html#add-event"
+                      method="get"
+                      autocomplete="off">
+
+                    <!-- Event Title -->
+                    <div class="form-group">
+
+                        <label for="event-title">
+                            Event Title *
+                        </label>
+
+                        <input type="text"
+                               id="event-title"
+                               placeholder="Enter event title"
+                               required>
+
+                    </div>
+
+                    <!-- Event Type -->
+                    <div class="form-group">
+
+                        <label for="event-type">
+                            Event Type *
+                        </label>
+
+                        <select id="event-type" required>
+
+                            <option value="" disabled selected>
+                                Select event type
+                            </option>
+
+                            <option value="class">
+                                Class
+                            </option>
+
+                            <option value="practice">
+                                Practice
+                            </option>
+
+                            <option value="assessment">
+                                Assessment
+                            </option>
+
+                            <option value="assignment">
+                                Assignment
+                            </option>
+
+                            <option value="study">
+                                Self Study
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Event Date -->
+                    <div class="form-group">
+
+                        <label for="event-date">
+                            Event Date *
+                        </label>
+
+                        <input type="date"
+                               id="event-date"
+                               required>
+
+                    </div>
+
+                    <!-- Event Time -->
+                    <div class="form-group">
+
+                        <label for="event-time">
+                            Event Time *
+                        </label>
+
+                        <input type="time"
+                               id="event-time"
+                               required>
+
+                    </div>
+
+                    <!-- Course Selection -->
+                    <div class="form-group event-full-width">
+
+                        <label for="event-course">
+                            Select Course
+                        </label>
+
+                        <select id="event-course">
+
+                            <option value="">
+                                Select a course
+                            </option>
+
+                            <option>
+                                Python Fundamentals
+                            </option>
+
+                            <option>
+                                Web Development Bootcamp
+                            </option>
+
+                            <option>
+                                Machine Learning Essentials
+                            </option>
+
+                            <option>
+                                UI/UX Design with Figma
+                            </option>
+
+                            <option>
+                                Data Structures in C
+                            </option>
+
+                            <option>
+                                Deep Learning Specialization
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Event Description -->
+                    <div class="form-group event-full-width">
+
+                        <label for="event-description">
+                            Description
+                        </label>
+
+                        <textarea id="event-description"
+                                  rows="4"
+                                  placeholder="Add notes about your learning event..."></textarea>
+
+                    </div>
+
+                    <!-- Form Buttons -->
+                    <div class="event-form-actions event-full-width">
+
+                        <button type="reset"
+                                class="event-reset-btn">
+
+                            Clear Form
+
+                        </button>
+
+                        <button type="submit"
+                                class="workspace-primary-btn">
+
+                            + Add Event
+
+                        </button>
+
+                    </div>
+
+                    <p class="event-form-note event-full-width">
+
+                        This is a frontend demonstration form.
+                        Events are not saved or added to the calendar.
+
+                    </p>
+
+                </form>
+
+            </section>
+
+            <!-- Workspace Footer -->
+            <footer class="workspace-footer">
+
+                <p>
+                    &copy; 2026 SkillSync AI. All rights reserved.
+                </p>
+
+                <div>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="products.html">Products</a>
+
+                    <a href="demo.html">Support</a>
+
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

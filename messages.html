@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='93' font-size='125' text-anchor='middle' fill='%232563eb'%3E✺%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <title>Messages | SkillSync AI</title>
+</head>
+
+<body class="messages-page">
+
+    <!-- Workspace Navigation Bar -->
+    <header class="workspace-navbar">
+
+        <h2>
+            <a href="index.html" class="brand-link">
+                <span class="logo-icon">✺</span> SkillSync AI
+            </a>
+        </h2>
+
+        <div class="workspace-search">
+            <span>⌕</span>
+            <input type="search"
+                   placeholder="Search anything..."
+                   aria-label="Search dashboard">
+        </div>
+
+        <div class="workspace-actions">
+
+            <a href="index.html" class="workspace-home">
+                Home
+            </a>
+
+            <a href="notifications.html"
+               class="workspace-notification"
+               aria-label="Notifications">
+                ♧
+                <span class="notification-dot"></span>
+            </a>
+
+            <a href="profile.html"
+               class="workspace-avatar"
+               aria-label="My Profile">
+                SV
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="workspace-layout">
+
+        <!-- Workspace Sidebar -->
+        <aside class="workspace-sidebar">
+
+            <div class="workspace-user">
+
+                <div class="workspace-user-avatar">
+                    SV
+                </div>
+
+                <div class="workspace-user-info">
+                    <h3>Shreyash</h3>
+                    <p>Student Account</p>
+                </div>
+
+            </div>
+
+            <!-- Sidebar Navigation -->
+            <nav class="workspace-menu">
+
+                <p class="workspace-menu-title">
+                    WORKSPACE
+                </p>
+
+                <a href="index.html#dashboard"
+                   class="workspace-menu-item">
+                    <span class="workspace-menu-icon">⌂</span>
+                    Dashboard
+                </a>
+
+                <a href="my-courses.html"
+                   class="workspace-menu-item">
+                    <span class="workspace-menu-icon">▤</span>
+                    My Courses
+                </a>
+
+                <a href="schedule.html"
+                   class="workspace-menu-item">
+                    <span class="workspace-menu-icon">▦</span>
+                    Schedule
+                </a>
+
+                <a href="achievements.html"
+                   class="workspace-menu-item">
+                    <span class="workspace-menu-icon">☆</span>
+                    Achievements
+                </a>
+
+                <p class="workspace-menu-title">
+                    ANALYTICS
+                </p>
+
+                <a href="progress.html"
+                   class="workspace-menu-item">
+                    <span class="workspace-menu-icon">▥</span>
+                    My Progress
+                </a>
+
+                <a href="messages.html"
+                   class="workspace-menu-item active"
+                   aria-current="page">
+
+                    <span class="workspace-menu-icon">✉</span>
+                    Messages
+                    <span class="sidebar-message-count">3</span>
+
+                </a>
+
+                <a href="analytics.html"
+                   class="workspace-menu-item">
+                    <span class="workspace-menu-icon">◉</span>
+                    Analytics
+                </a>
+
+                <p class="workspace-menu-title">
+                    ACCOUNT
+                </p>
+
+                <a href="profile.html"
+                   class="workspace-menu-item">
+                    <span class="workspace-menu-icon">◎</span>
+                    My Profile
+                </a>
+
+                <a href="notifications.html"
+                   class="workspace-menu-item">
+
+                    <span class="workspace-menu-icon">♧</span>
+                    Notifications
+                    <span class="sidebar-message-count">3</span>
+
+                </a>
+
+            </nav>
+
+            <!-- Sidebar Bottom -->
+            <div class="workspace-sidebar-bottom">
+
+                <div class="workspace-upgrade">
+
+                    <span>✦</span>
+
+                    <h3>Unlock more features</h3>
+
+                    <p>
+                        Upgrade your learning experience
+                        with SkillSync Pro.
+                    </p>
+
+                    <a href="pricing.html">
+                        View Plans →
+                    </a>
+
+                </div>
+
+                <a href="login.html" class="workspace-logout">
+                    <span>⇥</span>
+                    Log Out
+                </a>
+
+            </div>
+
+        </aside>
+
+        <!-- Main Page Content -->
+        <main class="workspace-main">
+
+            <!-- Breadcrumb Navigation -->
+            <div class="workspace-breadcrumb">
+
+                <a href="index.html#dashboard">
+                    Dashboard
+                </a>
+
+                <span>›</span>
+                <span>Messages</span>
+
+            </div>
+
+            <!-- Page Heading -->
+            <section class="messages-heading">
+
+                <div>
+
+                    <span class="messages-tag">
+                        STAY CONNECTED
+                    </span>
+
+                    <h1>Messages</h1>
+
+                    <p>
+                        Connect with your instructors,
+                        ask questions and get learning support.
+                    </p>
+
+                </div>
+
+                <a href="#new-message"
+                   class="workspace-primary-btn">
+                    + New Message
+                </a>
+
+            </section>
+
+            <!-- Message Statistics -->
+            <section class="message-stats">
+
+                <article class="message-stat">
+
+                    <span class="message-stat-icon message-blue">
+                        ✉
+                    </span>
+
+                    <div>
+                        <h2>5</h2>
+                        <p>Conversations</p>
+                    </div>
+
+                </article>
+
+                <article class="message-stat">
+
+                    <span class="message-stat-icon message-orange">
+                        ●
+                    </span>
+
+                    <div>
+                        <h2>3</h2>
+                        <p>Unread Messages</p>
+                    </div>
+
+                </article>
+
+                <article class="message-stat">
+
+                    <span class="message-stat-icon message-green">
+                        ✓
+                    </span>
+
+                    <div>
+                        <h2>3</h2>
+                        <p>Available Contacts</p>
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Main Messaging Interface -->
+            <section class="messaging-container">
+
+                <!-- CSS-only Conversation Controls -->
+                <input type="radio"
+                       id="chat-james"
+                       name="active-chat"
+                       checked>
+
+                <input type="radio"
+                       id="chat-sarah"
+                       name="active-chat">
+
+                <input type="radio"
+                       id="chat-alex"
+                       name="active-chat">
+
+                <input type="radio"
+                       id="chat-john"
+                       name="active-chat">
+
+                <input type="radio"
+                       id="chat-support"
+                       name="active-chat">
+
+                <!-- Conversation Sidebar -->
+                <aside class="conversation-sidebar">
+
+                    <div class="conversation-heading">
+
+                        <div>
+                            <h2>Conversations</h2>
+                            <p>Your recent messages</p>
+                        </div>
+
+                        <span class="conversation-total">5</span>
+
+                    </div>
+
+                    <!-- Conversation Search -->
+                    <div class="conversation-search">
+
+                        <span>⌕</span>
+
+                        <input type="search"
+                               placeholder="Search messages..."
+                               aria-label="Search conversations">
+
+                    </div>
+
+                    <!-- Conversation List -->
+                    <div class="conversation-list">
+
+                        <!-- James Carter -->
+                        <label for="chat-james"
+                               class="conversation-item">
+
+                            <div class="conversation-avatar message-blue">
+                                JC
+                                <span class="contact-online"></span>
+                            </div>
+
+                            <div class="conversation-information">
+
+                                <div class="conversation-top">
+                                    <h3>James Carter</h3>
+                                    <time>10:30 AM</time>
+                                </div>
+
+                                <p class="conversation-role">
+                                    Python Instructor
+                                </p>
+
+                                <div class="conversation-bottom">
+
+                                    <p>
+                                        Great work on your assignment!
+                                    </p>
+
+                                    <span class="unread-count">2</span>
+
+                                </div>
+
+                            </div>
+
+                        </label>
+
+                        <!-- Sarah Johnson -->
+                        <label for="chat-sarah"
+                               class="conversation-item">
+
+                            <div class="conversation-avatar message-purple">
+                                SJ
+                                <span class="contact-online"></span>
+                            </div>
+
+                            <div class="conversation-information">
+
+                                <div class="conversation-top">
+                                    <h3>Sarah Johnson</h3>
+                                    <time>9:15 AM</time>
+                                </div>
+
+                                <p class="conversation-role">
+                                    Web Development Instructor
+                                </p>
+
+                                <div class="conversation-bottom">
+
+                                    <p>
+                                        Check the responsive design module.
+                                    </p>
+
+                                    <span class="unread-count">1</span>
+
+                                </div>
+
+                            </div>
+
+                        </label>
+
+                        <!-- Alex Morgan -->
+                        <label for="chat-alex"
+                               class="conversation-item">
+
+                            <div class="conversation-avatar message-green">
+                                AM
+                            </div>
+
+                            <div class="conversation-information">
+
+                                <div class="conversation-top">
+                                    <h3>Alex Morgan</h3>
+                                    <time>Yesterday</time>
+                                </div>
+
+                                <p class="conversation-role">
+                                    Machine Learning Instructor
+                                </p>
+
+                                <div class="conversation-bottom">
+
+                                    <p>
+                                        The next module covers regression.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </label>
+
+                        <!-- John Doe -->
+                        <label for="chat-john"
+                               class="conversation-item">
+
+                            <div class="conversation-avatar message-pink">
+                                JD
+                            </div>
+
+                            <div class="conversation-information">
+
+                                <div class="conversation-top">
+                                    <h3>John Doe</h3>
+                                    <time>11 Dec</time>
+                                </div>
+
+                                <p class="conversation-role">
+                                    UI/UX Design Instructor
+                                </p>
+
+                                <div class="conversation-bottom">
+
+                                    <p>
+                                        Review the Figma design exercise.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </label>
+
+                        <!-- SkillSync Support -->
+                        <label for="chat-support"
+                               class="conversation-item">
+
+                            <div class="conversation-avatar message-orange">
+                                SS
+                                <span class="contact-online"></span>
+                            </div>
+
+                            <div class="conversation-information">
+
+                                <div class="conversation-top">
+                                    <h3>SkillSync Support</h3>
+                                    <time>10 Dec</time>
+                                </div>
+
+                                <p class="conversation-role">
+                                    Support Team
+                                </p>
+
+                                <div class="conversation-bottom">
+                                    <p>How can we help you?</p>
+                                </div>
+
+                            </div>
+
+                        </label>
+
+                    </div>
+
+                    <!-- Sidebar Help Card -->
+                    <div class="conversation-help">
+
+                        <span>?</span>
+
+                        <div>
+
+                            <h3>Need assistance?</h3>
+
+                            <p>
+                                Connect with our support team.
+                            </p>
+
+                            <label for="chat-support">
+                                Contact Support →
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+                <!-- Right Chat Area -->
+                <div class="chat-area">
+
+                    <!-- Chat 1: James Carter -->
+                    <div class="chat-panel james-panel">
+
+                        <header class="chat-header">
+
+                            <div class="chat-contact-avatar message-blue">
+                                JC
+                                <span class="contact-online"></span>
+                            </div>
+
+                            <div class="chat-contact-info">
+
+                                <h3>James Carter</h3>
+
+                                <p>
+                                    Python Instructor
+
+                                    <span class="chat-online">
+                                        ● Available
+                                    </span>
+                                </p>
+
+                            </div>
+
+                            <details class="chat-options">
+
+                                <summary aria-label="Conversation options">
+                                    ⋮
+                                </summary>
+
+                                <div class="chat-options-menu">
+
+                                    <a href="my-courses.html#python-course">
+                                        View Course
+                                    </a>
+
+                                    <a href="schedule.html">
+                                        View Schedule
+                                    </a>
+
+                                </div>
+
+                            </details>
+
+                        </header>
+
+                        <!-- Chat History -->
+                        <div class="chat-history">
+
+                            <div class="chat-date-divider">
+                                <span>13 December 2026</span>
+                            </div>
+
+                            <!-- Received Message -->
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-blue">
+                                    JC
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        James Carter
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Hello Shreyash! How is your
+                                        Python Fundamentals course going?
+                                    </div>
+
+                                    <time>10:00 AM</time>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Sent Message -->
+                            <div class="chat-message sent-message">
+
+                                <div class="message-content">
+
+                                    <div class="message-bubble">
+                                        Hello sir! The course is going well.
+                                        I have completed most of the
+                                        programming fundamentals.
+                                    </div>
+
+                                    <time>10:05 AM ✓✓</time>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Received Message -->
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-blue">
+                                    JC
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        James Carter
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        That's great! Make sure you practise
+                                        functions, dictionaries and
+                                        object-oriented programming.
+                                    </div>
+
+                                    <time>10:10 AM</time>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Sent Message -->
+                            <div class="chat-message sent-message">
+
+                                <div class="message-content">
+
+                                    <div class="message-bubble">
+                                        Sure sir. I have also completed
+                                        the latest practice assignment.
+                                    </div>
+
+                                    <time>10:20 AM ✓✓</time>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Received Message -->
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-blue">
+                                    JC
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        James Carter
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Great work on your assignment!
+                                        Keep practising at your own pace.
+                                    </div>
+
+                                    <time>10:30 AM</time>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Chat 2: Sarah Johnson -->
+                    <div class="chat-panel sarah-panel">
+
+                        <header class="chat-header">
+
+                            <div class="chat-contact-avatar message-purple">
+                                SJ
+                                <span class="contact-online"></span>
+                            </div>
+
+                            <div class="chat-contact-info">
+
+                                <h3>Sarah Johnson</h3>
+
+                                <p>
+                                    Web Development Instructor
+
+                                    <span class="chat-online">
+                                        ● Available
+                                    </span>
+                                </p>
+
+                            </div>
+
+                            <details class="chat-options">
+
+                                <summary aria-label="Conversation options">
+                                    ⋮
+                                </summary>
+
+                                <div class="chat-options-menu">
+
+                                    <a href="my-courses.html">
+                                        View Courses
+                                    </a>
+
+                                    <a href="schedule.html">
+                                        View Schedule
+                                    </a>
+
+                                </div>
+
+                            </details>
+
+                        </header>
+
+                        <div class="chat-history">
+
+                            <div class="chat-date-divider">
+                                <span>13 December 2026</span>
+                            </div>
+
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-purple">
+                                    SJ
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        Sarah Johnson
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Hello! Have you completed your
+                                        frontend website project?
+                                    </div>
+
+                                    <time>9:00 AM</time>
+
+                                </div>
+
+                            </div>
+
+                            <div class="chat-message sent-message">
+
+                                <div class="message-content">
+
+                                    <div class="message-bubble">
+                                        I'm currently working on the
+                                        dashboard pages using HTML and CSS.
+                                    </div>
+
+                                    <time>9:05 AM ✓✓</time>
+
+                                </div>
+
+                            </div>
+
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-purple">
+                                    SJ
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        Sarah Johnson
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Excellent! Check the responsive
+                                        design module and test your
+                                        website on different screen sizes.
+                                    </div>
+
+                                    <time>9:15 AM</time>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Chat 3: Alex Morgan -->
+                    <div class="chat-panel alex-panel">
+
+                        <header class="chat-header">
+
+                            <div class="chat-contact-avatar message-green">
+                                AM
+                            </div>
+
+                            <div class="chat-contact-info">
+
+                                <h3>Alex Morgan</h3>
+
+                                <p>
+                                    Machine Learning Instructor
+
+                                    <span class="chat-offline">
+                                        ● Offline
+                                    </span>
+                                </p>
+
+                            </div>
+
+                            <details class="chat-options">
+
+                                <summary aria-label="Conversation options">
+                                    ⋮
+                                </summary>
+
+                                <div class="chat-options-menu">
+
+                                    <a href="my-courses.html">
+                                        View Courses
+                                    </a>
+
+                                </div>
+
+                            </details>
+
+                        </header>
+
+                        <div class="chat-history">
+
+                            <div class="chat-date-divider">
+                                <span>12 December 2026</span>
+                            </div>
+
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-green">
+                                    AM
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        Alex Morgan
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Have you understood the difference
+                                        between supervised and unsupervised
+                                        learning?
+                                    </div>
+
+                                    <time>2:15 PM</time>
+
+                                </div>
+
+                            </div>
+
+                            <div class="chat-message sent-message">
+
+                                <div class="message-content">
+
+                                    <div class="message-bubble">
+                                        Yes sir. Supervised learning uses
+                                        labelled data while unsupervised
+                                        learning discovers patterns in
+                                        unlabelled data.
+                                    </div>
+
+                                    <time>2:20 PM ✓✓</time>
+
+                                </div>
+
+                            </div>
+
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-green">
+                                    AM
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        Alex Morgan
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Correct! The next module covers
+                                        regression and classification.
+                                    </div>
+
+                                    <time>2:30 PM</time>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Chat 4: John Doe -->
+                    <div class="chat-panel john-panel">
+
+                        <header class="chat-header">
+
+                            <div class="chat-contact-avatar message-pink">
+                                JD
+                            </div>
+
+                            <div class="chat-contact-info">
+
+                                <h3>John Doe</h3>
+
+                                <p>
+                                    UI/UX Design Instructor
+
+                                    <span class="chat-offline">
+                                        ● Offline
+                                    </span>
+                                </p>
+
+                            </div>
+
+                            <details class="chat-options">
+
+                                <summary aria-label="Conversation options">
+                                    ⋮
+                                </summary>
+
+                                <div class="chat-options-menu">
+
+                                    <a href="my-courses.html">
+                                        View Courses
+                                    </a>
+
+                                </div>
+
+                            </details>
+
+                        </header>
+
+                        <div class="chat-history">
+
+                            <div class="chat-date-divider">
+                                <span>11 December 2026</span>
+                            </div>
+
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-pink">
+                                    JD
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        John Doe
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Remember to maintain consistent
+                                        typography, spacing and colours
+                                        throughout your website.
+                                    </div>
+
+                                    <time>11:00 AM</time>
+
+                                </div>
+
+                            </div>
+
+                            <div class="chat-message sent-message">
+
+                                <div class="message-content">
+
+                                    <div class="message-bubble">
+                                        Sure! I am using the same design
+                                        theme across all my project pages.
+                                    </div>
+
+                                    <time>11:15 AM ✓✓</time>
+
+                                </div>
+
+                            </div>
+
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-pink">
+                                    JD
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        John Doe
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Great approach. Review the
+                                        Figma design exercise for more ideas.
+                                    </div>
+
+                                    <time>11:20 AM</time>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Chat 5: SkillSync Support -->
+                    <div class="chat-panel support-panel">
+
+                        <header class="chat-header">
+
+                            <div class="chat-contact-avatar message-orange">
+                                SS
+                                <span class="contact-online"></span>
+                            </div>
+
+                            <div class="chat-contact-info">
+
+                                <h3>SkillSync Support</h3>
+
+                                <p>
+                                    Support Team
+
+                                    <span class="chat-online">
+                                        ● Available
+                                    </span>
+                                </p>
+
+                            </div>
+
+                            <details class="chat-options">
+
+                                <summary aria-label="Conversation options">
+                                    ⋮
+                                </summary>
+
+                                <div class="chat-options-menu">
+
+                                    <a href="pricing.html">
+                                        Subscription Plans
+                                    </a>
+
+                                    <a href="demo.html">
+                                        Request Demo
+                                    </a>
+
+                                </div>
+
+                            </details>
+
+                        </header>
+
+                        <div class="chat-history">
+
+                            <div class="chat-date-divider">
+                                <span>10 December 2026</span>
+                            </div>
+
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-orange">
+                                    SS
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        SkillSync Support
+                                    </span>
+
+                                    <div class="message-bubble">
+                                        Welcome to SkillSync AI!
+                                        How can we help you today?
+                                    </div>
+
+                                    <time>10:00 AM</time>
+
+                                </div>
+
+                            </div>
+
+                            <div class="chat-message sent-message">
+
+                                <div class="message-content">
+
+                                    <div class="message-bubble">
+                                        I would like to know more about
+                                        the available subscription plans.
+                                    </div>
+
+                                    <time>10:10 AM ✓✓</time>
+
+                                </div>
+
+                            </div>
+
+                            <div class="chat-message received-message">
+
+                                <div class="small-chat-avatar message-orange">
+                                    SS
+                                </div>
+
+                                <div class="message-content">
+
+                                    <span class="message-sender">
+                                        SkillSync Support
+                                    </span>
+
+                                    <div class="message-bubble">
+
+                                        You can explore our Basic, Pro
+                                        and Premium plans on the Pricing page.
+
+                                        <a href="pricing.html">
+                                            View Pricing →
+                                        </a>
+
+                                    </div>
+
+                                    <time>10:15 AM</time>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Message Composer -->
+                    <div class="chat-composer">
+
+                        <div class="chat-composer-row">
+
+                            <label for="chat-attachment"
+                                   class="chat-attachment-button"
+                                   title="Select attachment">
+                                📎
+                            </label>
+
+                            <input type="file"
+                                   id="chat-attachment"
+                                   class="chat-file-input"
+                                   accept="image/*,.pdf,.txt">
+
+                            <textarea rows="1"
+                                      placeholder="Type a message..."
+                                      aria-label="Write a message"></textarea>
+
+                            <button type="button"
+                                    class="chat-send-button"
+                                    title="Messaging requires backend integration"
+                                    disabled>
+
+                                <span>➤</span>
+                                Send
+
+                            </button>
+
+                        </div>
+
+                        <p class="chat-composer-note">
+                            Demo interface only. Conversations and
+                            availability statuses are illustrative.
+                            Messages and attachments are not transmitted.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- New Message Section -->
+            <section class="new-message-section" id="new-message">
+
+                <div class="new-message-heading">
+
+                    <div>
+
+                        <span class="messages-tag">
+                            START A CONVERSATION
+                        </span>
+
+                        <h2>Compose New Message</h2>
+
+                        <p>
+                            Contact an instructor or the support team.
+                        </p>
+
+                    </div>
+
+                    <span class="new-message-icon">
+                        ✉
+                    </span>
+
+                </div>
+
+                <!-- New Message Form -->
+                <form class="new-message-form"
+                      action="messages.html#new-message"
+                      method="get"
+                      autocomplete="off">
+
+                    <!-- Recipient -->
+                    <div class="form-group">
+
+                        <label for="message-recipient">
+                            Send To *
+                        </label>
+
+                        <select id="message-recipient" required>
+
+                            <option value="" disabled selected>
+                                Select a recipient
+                            </option>
+
+                            <option>
+                                James Carter — Python
+                            </option>
+
+                            <option>
+                                Sarah Johnson — Web Development
+                            </option>
+
+                            <option>
+                                Alex Morgan — Machine Learning
+                            </option>
+
+                            <option>
+                                John Doe — UI/UX Design
+                            </option>
+
+                            <option>
+                                SkillSync Support
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="form-group">
+
+                        <label for="message-subject">
+                            Subject *
+                        </label>
+
+                        <input type="text"
+                               id="message-subject"
+                               maxlength="100"
+                               placeholder="Enter message subject"
+                               required>
+
+                    </div>
+
+                    <!-- Message -->
+                    <div class="form-group message-full-width">
+
+                        <label for="message-body">
+                            Your Message *
+                        </label>
+
+                        <textarea id="message-body"
+                                  rows="5"
+                                  maxlength="2000"
+                                  placeholder="Write your message here..."
+                                  required></textarea>
+
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="new-message-actions message-full-width">
+
+                        <button type="reset"
+                                class="message-reset-button">
+                            Clear Message
+                        </button>
+
+                        <button type="submit"
+                                class="workspace-primary-btn">
+                            Validate Form →
+                        </button>
+
+                    </div>
+
+                    <p class="new-message-note message-full-width">
+                        This form demonstrates HTML input validation.
+                        Use sample information only.
+                        Submitting does not deliver or save a message.
+                    </p>
+
+                </form>
+
+            </section>
+
+            <!-- Communication Help Section -->
+            <section class="message-help-banner">
+
+                <div>
+
+                    <h2>We're here to help.</h2>
+
+                    <p>
+                        Explore your courses or contact our support
+                        team for learning assistance.
+                    </p>
+
+                </div>
+
+                <a href="demo.html" class="message-help-button">
+                    Explore Support →
+                </a>
+
+            </section>
+
+            <!-- Workspace Footer -->
+            <footer class="workspace-footer">
+
+                <p>
+                    &copy; 2026 SkillSync AI. All rights reserved.
+                </p>
+
+                <div>
+
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="demo.html">Support</a>
+
+                </div>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
